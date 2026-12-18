@@ -89,10 +89,6 @@ These numbers move. The machine and its distance to the API aren't recorded here
 
 Need single-digit milliseconds on every read? Keep a local store. A hosted memory API earns its round trip when you want facts extracted from text, ranking by meaning, isolation per end user, and memory shared across machines and agents.
 
-## Changes
-
-Earlier versions of this README carried figures that were not measurements, including a "<50 ms" MemorySync number. They have been removed.
-
 ## Documentation and support
 
 - Docs: [query API](https://docs.memorysync.io/api/memory/query), [quickstart](https://docs.memorysync.io/quickstart)
